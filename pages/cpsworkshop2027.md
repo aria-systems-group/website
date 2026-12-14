@@ -1,5 +1,5 @@
 ---
-title: <small>CPS-IoT Week 2027 Workshop on</small><br>
+title: <small><small><small>CPS-IoT Week 2027 Workshop on</small></small></small><br>
   <b>Data-Driven CPS&colon; What Can We Really Guarantee?</b><br>Foundations, Limitations, and Future Directions
 layout: page 
 permalink: /workshops/data-driven-cps.html
