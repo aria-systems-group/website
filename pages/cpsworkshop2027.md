@@ -6,9 +6,9 @@ class: no-nav
 ---
 <nav class="workshop-nav">
   <a href="#about" class="nav-toggle">About</a>
-  <a href="" class="nav-toggle">Call for papers</a>
+  <a href="#call-for-papers" class="nav-toggle">Call for papers</a>
   <a href="" class="nav-toggle">Important dates</a>
-  <a href="#organizers" class="nav-toggle">Organizers</a>
+  <a href="" class="nav-toggle">Organizers</a>
   <a href="" class="nav-toggle">Invited Speakers</a>
   <a href="" class="nav-toggle">Program</a>
   <a href="" class="nav-toggle">Accepted Posters</a>
@@ -299,7 +299,7 @@ We invite submissions of extended abstracts, position papers, and work-in-progre
 
 <hr>
 
-<h2 id="organizers">Organizers</h2>
+<!-- <h2 id="organizers">Organizers</h2> -->
 
 <!-- <div class="people-grid">
 
