@@ -1,7 +1,7 @@
 ---
 title: <b>Data-Driven CPS&colon; What Can We Really Guarantee?</b> 
 layout: page 
-permalink: /workshops/data-driven-cap.html
+permalink: /workshops/data-driven-cps.html
 class: no-nav
 ---
 <nav class="workshop-nav">
