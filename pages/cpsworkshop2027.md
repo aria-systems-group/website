@@ -311,7 +311,7 @@ We invite submissions of extended abstracts, position papers, and work-in-progre
 
   <div class="person-card">
     <img src="/assets/images/workshop_pix/eduardo_costa.png" alt="Eduardo Costa">
-    <h3><a href="">Eduardo Figueiredo Mota Diniz Costa</a></h3>
+    <h3><a href="https://eduardofmdcosta.github.io/">Eduardo Figueiredo</a></h3>
     <p class="role">PhD Candidate</p>
     <p>TU Delft</p>
   </div>
