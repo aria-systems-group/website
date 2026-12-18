@@ -147,9 +147,7 @@ This workshop addresses the critical need for techniques that account for imperf
 
 <h2 id="about">Overview</h2>
 
-Data-driven and learning-based methods are increasingly used to *model*, *analyze*, and *control* Cyber-Physical Systems (CPS). While these methods have demonstrated remarkable empirical capabilities, understanding what can be rigorously guaranteed about their behavior remains a fundamental challenge. Existing approaches offer a diverse range of guarantees, includin  
-*deterministic*,
-*probabilistic*, *statistical*, *finite-sample*, and *asymptotic* guarantees, often under *substantially different assumptions*.
+Data-driven and learning-based methods are increasingly used to *model*, *analyze*, and *control* Cyber-Physical Systems (CPS). While these methods have demonstrated remarkable empirical capabilities, understanding what can be rigorously guaranteed about their behavior remains a fundamental challenge. Existing approaches offer a diverse range of guarantees, including *deterministic*, *probabilistic*, *statistical*, *finite-sample*, and *asymptotic* guarantees, often under *substantially different assumptions*.
 
 This workshop aims to bring together researchers from academia and industry across control theory, formal methods, and machine learning to *critically examine existing guarantees* for data-driven CPS and explore the need for and possibilities of developing new ones. Rather than focusing on particular algorithms, the workshop emphasizes the 
 *nature, strength, assumptions*, and *limitations* of different guarantees, as well as their practical relevance.
