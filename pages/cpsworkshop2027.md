@@ -300,22 +300,29 @@ We invite submissions of extended abstracts, position papers, and work-in-progre
 
 <hr>
 
-<!-- <h2 id="organizers">Organizers</h2> -->
+<h2 id="organizers">Organizers</h2>
 
-<!-- <div class="people-grid">
+<div class="people-grid">
 
   <div class="person-card">
-    <img src="/assets/images/qihengho.jpg" alt="Qi Heng Ho">
-    <h3><a href="https://www.aoe.vt.edu/people/faculty/qi-heng-ho.html">Qi Heng Ho</a></h3>
-    <p class="role">Assistant Professor</p>
-    <p>Virginia Tech</p>
+    <img src="/assets/images/workshop_pix/Ibon_Gracia.png" alt="Ibon Gracia">
+    <h3><a href="">Ibon Gracia</a></h3>
+    <p class="role">PhD Candidate</p>
+    <p>University of Colorado Boulder</p>
   </div>
 
   <div class="person-card">
-    <img src="/assets/images/Malika%20Meghjani%20Profile.jpg" alt="Malika Meghjani">
-    <h3><a href="https://www.malikameghjani.com/">Malika Meghjani</a></h3>
+    <img src="/assets/images/workshop_pix/eduardo_costa.png" alt="Eduardo Costa">
+    <h3><a href="">Eduardo Figueiredo Mota Diniz Costa</a></h3>
+    <p class="role">PhD Candidate</p>
+    <p>TU Delft</p>
+  </div>
+
+  <div class="person-card">
+    <img src="/assets/images/workshop_pix/Luca_Laurenti.png" alt="Luca Laurenti">
+    <h3><a href="https://learningforlife.tudelft.nl/instructors/luca-laurenti/">Luca Laurenti</a></h3>
     <p class="role">Assistant Professor</p>
-    <p>Singapore University of Technology and Design</p>
+    <p>TU Delft</p>
   </div>
 
   <div class="person-card">
@@ -325,7 +332,7 @@ We invite submissions of extended abstracts, position papers, and work-in-progre
     <p>University of Colorado Boulder</p>
   </div>
 
-</div> -->
+</div>
 
 <!-- For inquiries, please contact: [rss2026wpcis@gmail.com](mailto:rss2026wpcis@gmail.com) -->
 
