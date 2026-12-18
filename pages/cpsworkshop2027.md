@@ -9,7 +9,7 @@ class: no-nav
   <a href="#about" class="nav-toggle">About</a>
   <a href="#call-for-papers" class="nav-toggle">Call for papers</a>
   <a href="" class="nav-toggle">Important dates</a>
-  <a href="" class="nav-toggle">Organizers</a>
+  <a href="#organizers" class="nav-toggle">Organizers</a>
   <a href="" class="nav-toggle">Invited Speakers</a>
   <a href="" class="nav-toggle">Program</a>
   <a href="" class="nav-toggle">Accepted Posters</a>
